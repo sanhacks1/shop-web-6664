@@ -1,0 +1,25 @@
+{
+  "name": "shop-web-6664",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sh3-hunt-org-5330/shop-web-6664.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sh3-hunt-org-5330/shop-web-6664/issues"
+  },
+  "homepage": "https://github.com/sh3-hunt-org-5330/shop-web-6664#readme",
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
